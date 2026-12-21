@@ -89,7 +89,7 @@
   "devDependencies": {
     "@swc/core": "^1.16.20",
     "@types/node": "^26.6.5",
-    "acorn": "^8.19.0",
+    "acorn": "^8.19.2",
     "core-js": "^3.50.0",
     "fflate": "^0.8.3",
     "publint": "^0.3.17",
